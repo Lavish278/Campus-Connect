@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="outerBorder">
+    <div class="logo"><img src="images/logo.png" alt="logo" width="100px" /></div>
+    <div class="name"><h1>Campus Connect</h1></div>
+    <div class="slogan"><p>Empowering Education, Simplifying Records.</p></div>
+
+    <div class="loginBox">
+      <form action="">
+        <h2>Student Registration</h2>
+        <p class="description">Fill in the details below to register as a student.</p>
+
+        <label for="name">Full Name</label>
+        <input class="inputBox" type="text" id="name" placeholder="Enter your full name" required />
+
+        <label for="email">Email</label>
+        <input class="inputBox" type="email" id="email" placeholder="Enter your email" required />
+
+        <label for="student-id">Student ID</label>
+        <input class="inputBox" type="text" id="student-id" placeholder="Enter your student ID" required />
+
+        <label for="password">Password</label>
+        <input class="inputBox" type="password" id="password" placeholder="Create a password" required />
+
+        <label for="confirm-password">Confirm Password</label>
+        <input class="inputBox" type="password" id="confirm-password" placeholder="Confirm your password" required />
+
+        <input class="StudentButton" type="submit" value="Register" />
+
+        <p class="register">Already have an account? <a href="../Login/login.html">Login</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

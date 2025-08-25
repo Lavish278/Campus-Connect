@@ -1,0 +1,101 @@
+
+.attendance-summary {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  color: var(--dark);
+}
+
+.attendance-table {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.attendance-table h2 {
+  margin-bottom: 1rem;
+  color: var(--blue);
+}
+
+.attendance-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--neutral);
+  color: var(--dark);
+}
+
+.status {
+  font-weight: bold;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+}
+
+.status.good {
+  color: var(--green);
+}
+
+.status.warning {
+  color: var(--yellow);
+}
+
+.status.critical {
+  color: var(--error);
+}
+
+.leave-request {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.leave-request h2 {
+  margin-bottom: 1rem;
+  color: var(--blue);
+}
+
+.leave-request form {
+  display: flex;
+  flex-direction: column;
+}
+
+.leave-request label {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.leave-request input,
+.leave-request textarea {
+  padding: 0.75rem;
+  border: 1px solid var(--gray);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.leave-request button {
+  margin-top: 1.5rem;
+  padding: 0.75rem;
+  background-color: var(--blue);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.leave-request button:hover {
+  background-color: var(--green);
+}

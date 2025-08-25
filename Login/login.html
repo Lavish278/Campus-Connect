@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusConnect Login</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="validate.js"></script>
+</head>
+<body>
+  <div class="outerBorder">
+    <div class="logo"><img src="images/logo.png" alt="logo" width="100px" /></div>
+    <div class="name"><h1>Campus Connect</h1></div>
+    <div class="slogan"><p>Empowering Education, Simplifying Records.</p></div>
+
+    <div class="loginBox">
+      <form action="login.php" method="POST" onsubmit="return validateForm()">
+        <h2>Login</h2>
+        <p class="description">Enter your email below to login to your account.</p>
+
+        <label for="email">Email</label>
+        <input class="inputBox" type="email" id="email" name="email" placeholder="Enter your Email" required />
+
+        <label for="password">Password</label>
+        <input class="inputBox" type="password" id="password" name="password" placeholder="Enter your password" required />
+
+        <input class="AdminButton" type="submit" name="adminLogin" value="Admin Login" />
+        <input class="StudentButton" type="submit" name="studentLogin" value="Student Login" />
+
+        <p class="register">Don't have an account? <a href="../Registration/register.html">Register</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

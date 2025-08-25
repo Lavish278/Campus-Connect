@@ -1,0 +1,71 @@
+.support-info,
+.query-form,
+.faq-links {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.support-info h2,
+.query-form h2,
+.faq-links h2 {
+  margin-bottom: 1rem;
+  color: var(--blue);
+}
+
+.support-info p {
+  margin: 0.5rem 0;
+  color: var(--dark);
+}
+
+.query-form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+  color: var(--dark);
+}
+
+.query-form input,
+.query-form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border: 1px solid var(--neutral);
+  border-radius: 4px;
+}
+
+.query-form button {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--blue);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.query-form button:hover {
+  background-color: var(--green);
+}
+
+.faq-links ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.faq-links li {
+  margin-bottom: 0.8rem;
+}
+
+.faq-links a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.faq-links a:hover {
+  text-decoration: underline;
+}
